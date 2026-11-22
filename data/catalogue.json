@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "meta": {
     "title": "Musiktheorie",
-    "updatedAt": "2026-11-20T19:37:16.787Z",
+    "updatedAt": "2026-11-22T18:02:21.932Z",
     "source": "google-sheets"
   },
   "vocab": {
@@ -3438,6 +3438,106 @@
         "https://muk-labs.github.io/PolySpectra/docs/",
         "https://muk-labs.github.io/PolySpectra/?example=linked-strings",
         "https://github.com/MUK-Labs/PolySpectra"
+      ],
+      "status": "published",
+      "parentId": ""
+    },
+    {
+      "id": "r-muk-virtualface",
+      "title": "VirtualFace",
+      "url": "https://muk-labs.github.io/VirtualFace/",
+      "description": {
+        "de": "Spielbarer Browser-Prototyp zur enharmonischen Orgel mit zwei Tastenanordnungen. Er rekonstruiert das für Hans-André Stamm gebaute Sondermanual und stellt ihm Martin Vogels Entwurf von 1968 gegenüber. Sinustöne machen reine Intervalle hörbar. Eine Anleitung erläutert Aufbau, Frequenzverhältnisse und MIDI-Anbindung. Der Abgleich von Stimmung und MIDI-Belegung mit dem Originalinstrument steht noch aus.",
+        "en": "A playable browser prototype of the enharmonic pipe organ with two keyboard layouts. It reconstructs the special manual built for Hans-André Stamm alongside Martin Vogel’s 1968 design. Sine tones let you hear just intervals. A guide explains the layouts, frequency ratios and MIDI setup. The model’s tuning and MIDI mapping are provisional pending comparison with the physical organ."
+      },
+      "subjects": [
+        "tuning",
+        "instrumentation",
+        "composition"
+      ],
+      "topics": [
+        "interval-ratios",
+        "intonation",
+        "instrument-families"
+      ],
+      "stages": [
+        "bachelor",
+        "master",
+        "continuing"
+      ],
+      "difficulty": "intermediate",
+      "languages": [
+        "en"
+      ],
+      "type": "interactive",
+      "institutionIds": [
+        "muk"
+      ],
+      "maintainerIds": [
+        "adrian-artacho"
+      ],
+      "authors": [
+        "Adrián Artacho"
+      ],
+      "access": "free",
+      "license": "",
+      "prerequisites": {
+        "de": "Aktueller Browser mit Audiowiedergabe. Die optionale MIDI-Anbindung erfordert Web-MIDI-Unterstützung und eine MIDI-Freigabe im Browser.",
+        "en": "A current browser with audio playback. Optional MIDI connectivity requires Web MIDI support and browser MIDI permission."
+      },
+      "reviewedAt": "2026-11-22",
+      "sourceUrls": [
+        "https://muk-labs.github.io/VirtualFace/guide.html",
+        "https://github.com/MUK-Labs/VirtualFace"
+      ],
+      "status": "published",
+      "parentId": ""
+    },
+    {
+      "id": "r-muk-audiate",
+      "title": "Audiate",
+      "url": "https://muk-labs.github.io/audiate/",
+      "description": {
+        "de": "Interaktive Gehörbildungs-App zum Üben des inneren Hörens. Nach einem Startton folgen aufsteigende oder absteigende Intervalle als einzelne Hinweise. Lernende stellen sich die Tonkette vor, singen den Zielton und können anschließend die ganze Kette hören und im Notenbild lesen. Fünf Stufen steigern die Länge und Schwierigkeit. Eine optionale Mikrofonanzeige zeigt live die Abweichung vom Zielton in Cent.",
+        "en": "An interactive ear-training app for practising inner hearing. After a starting pitch, learners follow one ascending or descending interval at a time, imagine the chain, and sing the final note. The reveal plays the answer and shows the full chain in notation. Five levels increase the length and difficulty. An optional microphone meter shows pitch deviation in cents in real time."
+      },
+      "subjects": [
+        "aural-skills",
+        "tuning"
+      ],
+      "topics": [
+        "intervals",
+        "intonation"
+      ],
+      "stages": [
+        "music-school",
+        "pre-university",
+        "bachelor",
+        "continuing"
+      ],
+      "difficulty": "mixed",
+      "languages": [
+        "en"
+      ],
+      "type": "interactive",
+      "institutionIds": [
+        "muk"
+      ],
+      "maintainerIds": [
+        "adrian-artacho"
+      ],
+      "authors": [
+        "Adrián Artacho"
+      ],
+      "access": "free",
+      "license": "",
+      "prerequisites": {
+        "de": "Aktueller Browser mit Audiowiedergabe. Für die optionale Tonhöhenanzeige sind ein Mikrofon und die entsprechende Browserfreigabe erforderlich. Keine Anmeldung nötig.",
+        "en": "A current browser with audio playback. The optional pitch meter requires a microphone and browser permission. No account required."
+      },
+      "reviewedAt": "2026-11-22",
+      "sourceUrls": [
+        "https://github.com/MUK-Labs/audiate"
       ],
       "status": "published",
       "parentId": ""
