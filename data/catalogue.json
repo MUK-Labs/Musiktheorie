@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "meta": {
     "title": "Musiktheorie",
-    "updatedAt": "2026-11-22T18:02:21.932Z",
+    "updatedAt": "2026-12-03T08:26:08.564Z",
     "source": "google-sheets"
   },
   "vocab": {
@@ -3538,6 +3538,57 @@
       "reviewedAt": "2026-11-22",
       "sourceUrls": [
         "https://github.com/MUK-Labs/audiate"
+      ],
+      "status": "published",
+      "parentId": ""
+    },
+    {
+      "id": "r-muk-imu-connect",
+      "title": "IMU Connect",
+      "url": "https://muk-labs.github.io/IMU-connect/",
+      "description": {
+        "de": "Browserwerkzeug, das Bewegungsdaten eines Smartphones in MIDI-Control-Change-Signale umwandelt. QR-Kopplung verbindet den Handy-Browser mit dem Computer; Live-Diagramme, Kalibrierung, Skalierung und Glättung unterstützen das Zuordnen von Gesten zu Klangparametern in DAWs oder Patches. Auch ZIG SIM, HyperIMU und andere OSC-Apps werden über einen lokalen Empfänger unterstützt.",
+        "en": "A browser tool that turns smartphone motion data into MIDI Control Change messages. QR pairing connects the phone browser to the computer; live plots, calibration, scaling and smoothing help map gestures to sound parameters in DAWs or patches. ZIG SIM, HyperIMU and other OSC apps are also supported through a local receiver."
+      },
+      "subjects": [
+        "electronic-music",
+        "composition"
+      ],
+      "topics": [
+        "live-electronics",
+        "music-programming",
+        "improvisation"
+      ],
+      "stages": [
+        "music-school",
+        "pre-university",
+        "bachelor",
+        "master",
+        "continuing"
+      ],
+      "difficulty": "intermediate",
+      "languages": [
+        "en"
+      ],
+      "type": "interactive",
+      "institutionIds": [
+        "muk"
+      ],
+      "maintainerIds": [
+        "adrian-artacho"
+      ],
+      "authors": [
+        "Adrián Artacho / MUK Labs"
+      ],
+      "access": "free",
+      "license": "",
+      "prerequisites": {
+        "de": "Smartphone mit Bewegungssensoren und aktuellem Browser; Computer mit Web-MIDI-fähigem Browser wie Chrome oder Edge und Internetzugang. Für MIDI an eine DAW wird ein MIDI-Ausgang oder virtueller MIDI-Port benötigt. Native OSC-Apps erfordern den lokalen Empfänger. Die Sensorseite auf dem Telefon muss sichtbar bleiben. Keine Anmeldung nötig.",
+        "en": "A smartphone with motion sensors and a current browser; a computer with a Web MIDI browser such as Chrome or Edge and internet access. Sending MIDI to a DAW requires a MIDI output or virtual MIDI port. Native OSC apps require the local receiver. Keep the phone's sensor page visible. No account required."
+      },
+      "reviewedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://github.com/MUK-Labs/IMU-connect"
       ],
       "status": "published",
       "parentId": ""
