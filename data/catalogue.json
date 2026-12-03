@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "meta": {
     "title": "Musiktheorie",
-    "updatedAt": "2026-12-03T08:36:13.713Z",
+    "updatedAt": "2026-12-03T08:36:25.599Z",
     "source": "google-sheets"
   },
   "vocab": {
@@ -3538,6 +3538,109 @@
       "reviewedAt": "2026-11-22",
       "sourceUrls": [
         "https://github.com/MUK-Labs/audiate"
+      ],
+      "status": "published",
+      "parentId": ""
+    },
+    {
+      "id": "r-muk-crowdspot",
+      "title": "CrowdSpot",
+      "url": "https://muk-labs.github.io/CrowdSpot/",
+      "description": {
+        "de": "Browserwerkzeug zum anonymen Sammeln von Spotify-Titeln für gemeinsame Hörsitzungen. Lernende reichen Track-Links ohne Namensangabe oder Anmeldung ein; andere Vorschläge bleiben verborgen. Die Titel werden über das Spotify-Konto der Lehrperson einer privaten Playlist hinzugefügt. Getrennte Klassenlinks, Duplikatprüfung und eine Warteschlange unterstützen die Vorbereitung von Höranalyse und Repertoiregesprächen.",
+        "en": "A browser tool for collecting anonymous Spotify track suggestions for shared listening sessions. Learners submit track links without providing a name or signing in, while other suggestions remain hidden. Tracks are added to a private playlist through the teacher’s Spotify account. Separate class links, duplicate checking and queued transfers support listening analysis and repertoire discussions."
+      },
+      "subjects": [
+        "pedagogy",
+        "aural-skills",
+        "analysis"
+      ],
+      "topics": [
+        "teaching-methods",
+        "listening-analysis"
+      ],
+      "stages": [
+        "music-school",
+        "secondary",
+        "pre-university",
+        "bachelor",
+        "master",
+        "continuing"
+      ],
+      "difficulty": "unspecified",
+      "languages": [
+        "en"
+      ],
+      "type": "interactive",
+      "institutionIds": [
+        "muk"
+      ],
+      "maintainerIds": [
+        "adrian-artacho"
+      ],
+      "authors": [
+        "Adrián Artacho"
+      ],
+      "access": "mixed",
+      "license": "",
+      "prerequisites": {
+        "de": "Lernende: aktueller Browser, Internetzugang und Spotify-Track-Link; keine Anmeldung in CrowdSpot. Lehrende: eigene Einrichtung mit Google Apps Script, Google-Konto, Spotify-Entwickler-App und Spotify Premium sowie Autorisierung einer eigenen privaten Playlist. Die Einrichtung und regelmäßige Wiederverbindung sind in der Anleitung beschrieben.",
+        "en": "Learners: a current browser, internet access and a Spotify track link; no CrowdSpot sign-in. Teachers: a configured Google Apps Script backend, Google account, Spotify developer app and Spotify Premium, with authorization for an owned private playlist. Setup and periodic reconnection are documented in the guide."
+      },
+      "reviewedAt": "2026-11-24",
+      "sourceUrls": [
+        "https://github.com/MUK-Labs/CrowdSpot",
+        "https://github.com/MUK-Labs/CrowdSpot/blob/main/docs/SETUP.md"
+      ],
+      "status": "published",
+      "parentId": ""
+    },
+    {
+      "id": "r-muk-sound2midi",
+      "title": "sound2midi",
+      "url": "https://muk-labs.github.io/sound2midi/",
+      "description": {
+        "de": "sound2midi schätzt fortlaufend mehrere Tonhöhen aus einem wählbaren Audioeingang und zeigt sie in einer Live-Piano-Roll – mit MIDI-Ausgabe für Musikunterricht und Live-Elektronik. Empfindlichkeit, maximale Stimmenzahl (1–12) und MIDI-Kanal sind einstellbar; Erkennungseinstellungen lassen sich per URL teilen. Die Audioverarbeitung erfolgt lokal ohne Benutzerkonto. Die Erkennung ist näherungsweise und liefert keine ausgearbeitete Notentranskription.",
+        "en": "sound2midi continuously estimates multiple pitches from a selected audio input and displays them in a live piano roll, with MIDI output for music teaching and live electronics. Sensitivity, maximum simultaneous notes (1–12), and MIDI channel are adjustable; detection settings can be shared by URL. Audio is processed locally without an account. Detection is approximate and does not produce a polished score transcription."
+      },
+      "subjects": [
+        "electronic-music",
+        "composition"
+      ],
+      "topics": [
+        "audio-processing",
+        "live-electronics"
+      ],
+      "stages": [
+        "music-school",
+        "pre-university",
+        "bachelor",
+        "master",
+        "continuing"
+      ],
+      "difficulty": "intermediate",
+      "languages": [
+        "en"
+      ],
+      "type": "interactive",
+      "institutionIds": [
+        "muk"
+      ],
+      "maintainerIds": [
+        "adrian-artacho"
+      ],
+      "authors": [
+        "Adrián Artacho"
+      ],
+      "access": "free",
+      "license": "",
+      "prerequisites": {
+        "de": "Desktop-Version von Chrome oder Edge mit Audio- und gegebenenfalls MIDI-Berechtigung. Für Mac-Systemaudio wird ein virtueller Audioeingang wie BlackHole benötigt; MIDI an Max oder eine DAW lässt sich über einen aktivierten IAC-Bus weiterleiten. Keine Anmeldung nötig.",
+        "en": "Desktop Chrome or Edge with audio permission and, optionally, MIDI permission. Capturing Mac system audio requires a virtual audio input such as BlackHole; an enabled IAC bus can route MIDI to Max or a DAW. No account required."
+      },
+      "reviewedAt": "2026-11-25",
+      "sourceUrls": [
+        "https://github.com/MUK-Labs/sound2midi"
       ],
       "status": "published",
       "parentId": ""
