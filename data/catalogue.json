@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "meta": {
     "title": "Musiktheorie",
-    "updatedAt": "2026-12-03T08:29:25.757Z",
+    "updatedAt": "2026-12-03T08:36:13.713Z",
     "source": "google-sheets"
   },
   "vocab": {
@@ -3538,6 +3538,58 @@
       "reviewedAt": "2026-11-22",
       "sourceUrls": [
         "https://github.com/MUK-Labs/audiate"
+      ],
+      "status": "published",
+      "parentId": ""
+    },
+    {
+      "id": "r-muk-structures",
+      "title": "Structures – Fugenatlas",
+      "url": "https://muk-labs.github.io/structures/",
+      "description": {
+        "de": "Interaktiver Fugenatlas für Kontrapunkt und Analyse: Farbige Stimmen-Zeitachsen zeigen Themen- und Gegenthemen-Einsätze; beim Überfahren erscheinen kurze Notenbeispiele. Vergleichsansicht und reduzierter Präsentationsmodus unterstützen den Unterricht. Die Sammlung umfasst Bach, Schostakowitsch, Hindemith, Mendelssohn, Mozart und Beethoven. Bei zeitlich zugeordneten Aufnahmen lassen sich Einsätze gezielt anhören; andere Diagramme zeigen ausdrücklich Expositionen oder ausgewählte Einsätze.",
+        "en": "An interactive fugue atlas for counterpoint and analysis: coloured voice timelines show subject and countersubject entries, with short notation previews on hover. Comparison and minimal presentation views support classroom use. The collection includes Bach, Shostakovich, Hindemith, Mendelssohn, Mozart and Beethoven. Entries can be auditioned where a recording has been aligned; other diagrams explicitly identify exposition excerpts or selected entries."
+      },
+      "subjects": [
+        "counterpoint",
+        "form",
+        "analysis"
+      ],
+      "topics": [
+        "canon-imitation",
+        "voice-leading",
+        "analysis-methods",
+        "listening-analysis"
+      ],
+      "stages": [
+        "pre-university",
+        "bachelor",
+        "master",
+        "continuing"
+      ],
+      "difficulty": "mixed",
+      "languages": [
+        "en"
+      ],
+      "type": "interactive",
+      "institutionIds": [
+        "muk"
+      ],
+      "maintainerIds": [
+        "adrian-artacho"
+      ],
+      "authors": [
+        "Adrián Artacho"
+      ],
+      "access": "free",
+      "license": "Code: MIT; Analysedaten und Notenbeispiele: quellenspezifische Lizenzen",
+      "prerequisites": {
+        "de": "Aktueller Browser; Internetzugang für verlinkte Aufnahmen. Keine Anmeldung nötig. Synchronisierte Wiedergabe ist nur für Aufnahmen mit einer geprüften Zeitzuordnung verfügbar.",
+        "en": "A current browser; internet access for linked recordings. No account required. Synchronized playback is available only for recordings with a verified timing map."
+      },
+      "reviewedAt": "2026-11-25",
+      "sourceUrls": [
+        "https://github.com/MUK-Labs/structures"
       ],
       "status": "published",
       "parentId": ""
