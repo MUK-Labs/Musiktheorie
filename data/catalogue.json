@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "meta": {
     "title": "Musiktheorie",
-    "updatedAt": "2026-12-03T08:26:08.564Z",
+    "updatedAt": "2026-12-03T08:29:25.757Z",
     "source": "google-sheets"
   },
   "vocab": {
@@ -3578,7 +3578,7 @@
         "adrian-artacho"
       ],
       "authors": [
-        "Adrián Artacho / MUK Labs"
+        "Adrián Artacho"
       ],
       "access": "free",
       "license": "",
